@@ -1,0 +1,34 @@
+15 cấu hình × 3 frame
+  {'score_thr': '0.1', 'min_points': '0'}  → chi phí 28.3
+  {'score_thr': '0.1', 'min_points': '5'}  → chi phí 27.1
+  {'score_thr': '0.1', 'min_points': '10'}  → chi phí 25.9
+  {'score_thr': '0.2', 'min_points': '0'}  → chi phí 26.2
+  {'score_thr': '0.2', 'min_points': '5'}  → chi phí 25.0
+  {'score_thr': '0.2', 'min_points': '10'}  → chi phí 24.4
+  {'score_thr': '0.3', 'min_points': '0'}  → chi phí 19.0
+  {'score_thr': '0.3', 'min_points': '5'}  → chi phí 18.7
+  {'score_thr': '0.3', 'min_points': '10'}  → chi phí 18.4
+  {'score_thr': '0.4', 'min_points': '0'}  → chi phí 17.5
+  {'score_thr': '0.4', 'min_points': '5'}  → chi phí 17.2
+  {'score_thr': '0.4', 'min_points': '10'}  → chi phí 16.9
+  {'score_thr': '0.5', 'min_points': '0'}  → chi phí 13.7
+  {'score_thr': '0.5', 'min_points': '5'}  → chi phí 13.7
+  {'score_thr': '0.5', 'min_points': '10'}  → chi phí 13.7
+
+Top 10 (ghi đủ ở d14_2A202604047\sweep.csv):
+    13.70  xóa   4 thêm   6 sửa  13  {'score_thr': '0.5', 'min_points': '0'}
+    13.70  xóa   4 thêm   6 sửa  13  {'score_thr': '0.5', 'min_points': '5'}
+    13.70  xóa   4 thêm   6 sửa  13  {'score_thr': '0.5', 'min_points': '10'}
+    16.90  xóa  18 thêm   5 sửa  13  {'score_thr': '0.4', 'min_points': '10'}
+    17.20  xóa  19 thêm   5 sửa  13  {'score_thr': '0.4', 'min_points': '5'}
+    17.50  xóa  20 thêm   5 sửa  13  {'score_thr': '0.4', 'min_points': '0'}
+    18.40  xóa  33 thêm   2 sửa  13  {'score_thr': '0.3', 'min_points': '10'}
+    18.70  xóa  34 thêm   2 sửa  13  {'score_thr': '0.3', 'min_points': '5'}
+    19.00  xóa  35 thêm   2 sửa  13  {'score_thr': '0.3', 'min_points': '0'}
+    24.40  xóa  53 thêm   2 sửa  13  {'score_thr': '0.2', 'min_points': '10'}
+Cấu hình tốt nhất → d14_2A202604047\best_config.json
+
+Leave-one-out (chọn trên các frame còn lại, chấm trên frame bỏ ra):
+  s03f32: cấu hình chọn {'score_thr': '0.3', 'min_points': '10'} → 9.6 (tốt nhất có thể 3.9)
+  s04f55: cấu hình chọn {'score_thr': '0.5', 'min_points': '0'} → 1.0 (tốt nhất có thể 1.0)
+  s05f25: cấu hình chọn {'score_thr': '0.5', 'min_points': '0'} → 8.8 (tốt nhất có thể 7.2)
